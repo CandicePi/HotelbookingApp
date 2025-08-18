@@ -10,9 +10,7 @@ function Navbar() {
 
          <div className="navbar-links-container"> 
             <h3>Traveled</h3>
-        <Link to={'/'}>Home</Link>
-        <Link to={'/listings'}>Listings</Link>
-        <Link to={'/bookings'}>Bookings</Link>
+       
          </div>  
 
         </div>
